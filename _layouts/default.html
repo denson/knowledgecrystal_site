@@ -485,7 +485,7 @@
   <footer class="site-footer">
     <div class="footer-wrapper">
       <p>&copy; {{ 'now' | date: '%Y' }} <a href="https://knowledgecrystal.com">{{ site.title }}</a>. Built by Denson.</p>
-      <p>{{ site.description }}</p>
+      <p>{{ page.footer_description | default: site.description }}</p>
     </div>
   </footer>
 

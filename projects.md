@@ -2,9 +2,64 @@
 layout: default
 title: Projects
 permalink: /projects.html
+excerpt: "Denson Smith's projects in healthcare, art conservation, property research, and AI retrieval tools."
+footer_description: "AI workflows that help people find evidence, learn together, and make better decisions."
 ---
 
+<style>
+  @media (max-width: 768px) {
+    .nav-wrapper { flex-direction: column; gap: 0.5rem; }
+    .nav-links { justify-content: center; flex-wrap: wrap; gap: 0.5rem; }
+    .nav-links a { padding: 0.5rem; }
+  }
+</style>
+
 # Projects
+
+My current projects use AI to help people find evidence, learn the material, and make decisions together. I'm based in Pueblo, Colorado; the work can bring together people in different places. The <a href="https://agent-chief-of-staff-network.denson.chatgpt.site/">Agent Chief of Staff Network</a> describes how people direct their own agents around shared evidence.
+
+## Current work
+
+<div class="grid">
+  <div class="card">
+    <h3>ChatGPT Health</h3>
+    <p>I connected my provider's patient portal and selected Apple Health data so my agent could help organize available records and prepare questions for a visit. I review the work and decide what to share with my healthcare professionals.</p>
+    <p>For my Medicare comparison, I helped the agent navigate Medicare and insurer websites and sign in where needed. When two plans tied on overall stars, my insurance and customer-service experience led me to ask about member satisfaction. The evidence it organized changed my choice. That result depended on my questions and access assistance as well as the agent's research.</p>
+    <p>Shared, source-linked <a href="https://acebilustat-lymphedema-research.denson.chatgpt.site/">lymphedema</a> and <a href="https://spinal-stenosis-research.denson.chatgpt.site/">spinal stenosis</a> guides give people and their agents a common research resource that experts can review.</p>
+    <p>A Pueblo caregiver class and an employee Benefits Decision Guide are proposed next steps.</p>
+    <div>
+      <span class="card-tag">OpenAI</span>
+      <span class="card-tag">Care preparation</span>
+      <span class="card-tag">Shared research</span>
+    </div>
+    <p style="margin-top: 1.5rem;"><a href="https://human-team-chatgpt-health.denson.chatgpt.site/" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.95rem;">Explore the Health case study &rarr;</a></p>
+    <p><a href="https://pueblo-medicare-2027-review-n26.denson.chatgpt.site/">Read the Medicare case study &rarr;</a></p>
+  </div>
+  <div class="card">
+    <h3>Aspen Acres: Property Research After a Fire</h3>
+    <p>A geospatial research prototype lets agents investigate properties in the Aspen Acres fire area. Starting with a parcel on a map, an agent can trace government records, follow leads to other sources, and organize the evidence for people to check.</p>
+    <p>Real estate judgment shapes the questions: does a permit apply to the parcel or to the wider subdivision? People determine what the records establish and what needs a call or site visit. A more general tool for Pueblo real estate teams is future work.</p>
+    <div>
+      <span class="card-tag">Geospatial research</span>
+      <span class="card-tag">Public records</span>
+      <span class="card-tag">Evidence review</span>
+    </div>
+    <p style="margin-top: 1.5rem;"><a href="https://agent-chief-of-staff-network.denson.chatgpt.site/#section-5" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.95rem;">Read the public Aspen Acres example &rarr;</a></p>
+  </div>
+  <div class="card">
+    <h3>Art Curation: The Art of Preserving</h3>
+    <p>A searchable field guide brings together documented conservation cases so owners, artists, and specialists can compare repair, restoration, stabilization, and preservation. The project can involve people across the country and, as others join, around the world.</p>
+    <p>In one Monet case, repairing torn canvas and removing a later varnish were separate decisions. The next teaching step is to use an agent to explore cases until a learner can explain the trade-offs in their own words and apply that judgment to unfamiliar work.</p>
+    <div>
+      <span class="card-tag">Art curation</span>
+      <span class="card-tag">Conservation</span>
+      <span class="card-tag">Learning with AI</span>
+    </div>
+    <p style="margin-top: 1.5rem;"><a href="https://conservation-field-guide-denson.denson.chatgpt.site/" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.95rem;">Explore The Art of Preserving &rarr;</a></p>
+  </div>
+</div>
+
+## Retrieval and developer tools
 
 <div class="grid">
   <div class="card">
@@ -44,4 +99,4 @@ permalink: /projects.html
   </div>
 </div>
 
-More projects coming soon. In the meantime, you can find my other work on [GitHub](https://github.com/denson).
+Find more of my technical work on [GitHub](https://github.com/denson).

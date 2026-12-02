@@ -24,7 +24,7 @@ My current projects use AI to help people find evidence, learn the material, and
   <div class="card">
     <h3>ChatGPT Health</h3>
     <p>I connected my provider's patient portal and selected Apple Health data so my agent could help organize available records and prepare questions for a visit. I review the work and decide what to share with my healthcare professionals.</p>
-    <p>For my Medicare comparison, I helped the agent navigate Medicare and insurer websites and sign in where needed. When two plans tied on overall stars, my insurance and customer-service experience led me to ask about member satisfaction. The evidence it organized changed my choice. That result depended on my questions and access assistance as well as the agent's research.</p>
+    <p>Health care insurance plan choice is one application. To choose my own plan, I helped the agent navigate Medicare and insurer websites and sign in where needed. When two plans tied on overall stars, my insurance and customer-service experience led me to ask about member satisfaction. The evidence it organized changed my choice. That result depended on my questions and access assistance as well as the agent's research.</p>
     <p>Shared, source-linked <a href="https://acebilustat-lymphedema-research.denson.chatgpt.site/">lymphedema</a> and <a href="https://spinal-stenosis-research.denson.chatgpt.site/">spinal stenosis</a> guides give people and their agents a common research resource that experts can review.</p>
     <p>A Pueblo caregiver class and an employee Benefits Decision Guide are proposed next steps.</p>
     <div>
@@ -33,7 +33,7 @@ My current projects use AI to help people find evidence, learn the material, and
       <span class="card-tag">Shared research</span>
     </div>
     <p style="margin-top: 1.5rem;"><a href="https://human-team-chatgpt-health.denson.chatgpt.site/" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.95rem;">Explore the Health case study &rarr;</a></p>
-    <p><a href="https://pueblo-medicare-2027-review-n26.denson.chatgpt.site/">Read the Medicare case study &rarr;</a></p>
+    <p><a href="https://pueblo-medicare-2027-review-n26.denson.chatgpt.site/">Explore health care insurance plan choice &rarr;</a></p>
   </div>
   <div class="card">
     <h3>Aspen Acres: Property Research After a Fire</h3>

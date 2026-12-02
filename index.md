@@ -37,10 +37,10 @@ footer_description: "AI workflows that help people find evidence, learn together
 <section id="health" aria-labelledby="health-title">
   <h2 id="health-title">ChatGPT Health and decisions about care and coverage</h2>
   <p>I connected my provider's patient portal and selected Apple Health data to ChatGPT Health. My agent can help organize the available records and prepare questions for a visit. I review the work and decide what to share with my healthcare professionals.</p>
-  <h3>The question that changed my Medicare choice</h3>
+  <h3>Health care insurance plan choice</h3>
   <p>Comparing insurance took more than those connections. Over a working session, I helped the agent navigate Medicare and insurer websites and sign in where needed. It gathered plan documents, provider listings, and coverage information. My two finalist plans tied on overall stars.</p>
   <p>My experience in insurance and customer service led me to ask how members rated the service they received. The agent retrieved and organized that evidence, and the findings changed my choice. I still had to check what the records meant: a directory entry doesn't confirm that the exact office accepts the exact plan, and a drug-cost estimate isn't a guarantee.</p>
-  <p><a href="https://human-team-chatgpt-health.denson.chatgpt.site/">Explore the Health case study</a> &middot; <a href="https://pueblo-medicare-2027-review-n26.denson.chatgpt.site/">Read the Medicare decision review</a></p>
+  <p><a href="https://human-team-chatgpt-health.denson.chatgpt.site/">Explore the Health case study</a> &middot; <a href="https://pueblo-medicare-2027-review-n26.denson.chatgpt.site/">Explore health care insurance plan choice</a></p>
   <div class="card">
     <h3>Shared research, individual decisions</h3>
     <p>The <a href="https://acebilustat-lymphedema-research.denson.chatgpt.site/">lymphedema</a> and <a href="https://spinal-stenosis-research.denson.chatgpt.site/">spinal stenosis</a> guides collect source-linked research that many people and their agents can consult. Maintaining a shared guide gives experts something concrete to review and saves each person from starting the same search again. Personal records and decisions stay with the individual and their care team.</p>

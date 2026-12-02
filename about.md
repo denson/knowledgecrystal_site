@@ -4,6 +4,15 @@ title: About
 permalink: /about.html
 ---
 
+<style>
+  @media (max-width: 768px) {
+    .nav-wrapper { flex-direction: column; gap: 0.5rem; }
+    .nav-links { justify-content: center; flex-wrap: wrap; gap: 0.5rem; }
+    .nav-links a { padding: 0.5rem; }
+    .page-content table { display: block; max-width: 100%; overflow-x: auto; }
+  }
+</style>
+
 # About Me
 
 Hi, I'm Denson. I'm an AI engineer passionate about building reliable, production-grade systems that leverage the power of Large Language Models and knowledge graphs without the hallucinations that plague so many modern AI applications.
@@ -12,7 +21,17 @@ I believe that the future of AI in enterprise isn't about the fanciest models or
 
 ## What I Do
 
-I specialize in solving the hard problems that emerge when deploying AI systems at scale:
+Over the last few months, the big change has been how much easier it is to integrate the tools and systems I'd already been developing into OpenAI's ecosystem for teams. My work on retrieval, knowledge graphs, and evidence checking can now become part of the way a team works with its agents.
+
+<div class="card">
+  <h3>The Agent Chief of Staff system</h3>
+  <p><strong>The team is the system. AI is the app.</strong></p>
+  <p>The Agent Chief of Staff Network is my working design for this approach. Each person directs their own agent. Teammates share evidence, check findings with their own expertise and agents, and make the decisions together.</p>
+  <p>The agents help gather records, connect information, and prepare short, source-linked reports that people have time to review. People supply context, question what is missing, and remain responsible for the decisions.</p>
+  <p style="margin-top: 1.5rem;"><a href="https://agent-chief-of-staff-network.denson.chatgpt.site/" class="btn btn-primary">Explore the Agent Chief of Staff Network &rarr;</a></p>
+</div>
+
+My existing engineering work provides components for these workflows:
 
 <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
   <div class="card">

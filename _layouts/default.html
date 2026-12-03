@@ -6,6 +6,13 @@
   <title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncatewords: 160 }}">
   <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | prepend: site.baseurl | prepend: site.url }}">
+  {%- assign last_character = page.url | slice: -1, 1 -%}
+  {%- if last_character == '/' -%}
+    {%- assign markdown_path = page.url | append: 'index.md' -%}
+  {%- else -%}
+    {%- assign markdown_path = page.url | replace: '.html', '.md' -%}
+  {%- endif %}
+  <link rel="alternate" type="text/markdown" href="{{ markdown_path | absolute_url }}">
 
   <style>
     /* Reset & Base Styles */
@@ -486,6 +493,7 @@
     <div class="footer-wrapper">
       <p>&copy; {{ 'now' | date: '%Y' }} <a href="https://knowledgecrystal.com">{{ site.title }}</a>. Built by Denson.</p>
       <p>{{ page.footer_description | default: site.description }}</p>
+      <p><a href="{{ markdown_path | relative_url }}">Read this page in Markdown</a> · <a href="{{ '/llms.txt' | relative_url }}">Markdown site index</a></p>
     </div>
   </footer>
 

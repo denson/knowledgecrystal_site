@@ -22,6 +22,8 @@ bundle exec jekyll serve
 
 ```bash
 bundle exec jekyll build
+python -m pip install markdownify==1.2.2 beautifulsoup4==4.14.2
+python _tools/build_markdown.py
 # Output: _site/ directory
 ```
 
@@ -78,12 +80,14 @@ bundle exec jekyll build
 
 ## Deployment
 
+The Pages workflow builds the HTML with Jekyll and creates Markdown from each rendered page.
+The footer links to the page's Markdown and to the site directory at `/llms.txt`.
+The complete Markdown is also available at `/llms-full.txt`. All three update on each deployment.
+
 ### GitHub Pages (Recommended)
 
-1. Create repository: `github.com/yourusername/knowledgecrystal.com`
-2. Push code to main branch
-3. Enable GitHub Pages in repo settings (Branch: main, Folder: / root)
-4. Site deploys automatically
+Select **GitHub Actions** as the publishing source in the repository’s Pages settings.
+Pull requests build the complete site for review. Changes merged to `main` publish automatically.
 
 ### Alternative Platforms
 

@@ -1,0 +1,5 @@
+# Markdown site index: https://knowledgecrystal.com/llms.txt
+User-agent: *
+Disallow:
+
+Sitemap: https://knowledgecrystal.com/sitemap.xml

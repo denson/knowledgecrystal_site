@@ -1,0 +1,45 @@
+name: Publish Knowledge Crystal
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/jekyll-build-pages@v1.0.13
+      - name: Generate Markdown and discovery files
+        run: |
+          python3 -m venv "$RUNNER_TEMP/markdown"
+          "$RUNNER_TEMP/markdown/bin/pip" install markdownify==1.2.2 beautifulsoup4==4.14.2
+          cp -R _site "$RUNNER_TEMP/public"
+          "$RUNNER_TEMP/markdown/bin/python" _tools/build_markdown.py "$RUNNER_TEMP/public"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/public
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

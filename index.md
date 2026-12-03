@@ -25,13 +25,6 @@ footer_description: "AI workflows that help people find evidence, learn together
   </div>
 </div>
 
-<section id="ask-your-dot" aria-labelledby="dot-review-title">
-  <h2 id="dot-review-title">Ask your dot to review my work for you</h2>
-  <p>Give your AI assistant (your dot) the link to this site and tell it what you’re trying to decide. Here’s a question someone planning a caregiver class in Pueblo could ask.</p>
-  <blockquote><p>Review https://knowledgecrystal.com/ for me. I’m deciding whether to invite Denson to help plan a caregiver class. What question changed his own health insurance decision? Show me the evidence he used. What has he already tried, and what would we still need to test before teaching it?</p></blockquote>
-  <p>You can check your dot’s brief against two public pages. The <a href="https://pueblo-medicare-2027-review-n26.denson.chatgpt.site/#satisfaction">member-experience comparison</a> shows what changed my choice when two plans tied on overall stars. My <a href="https://pueblo-health-teaching.denson.chatgpt.site/nurses">invitation to nursing educators</a> shows what I’m asking them to help develop.</p>
-</section>
-
 <section aria-labelledby="network-title">
   <h2 id="network-title">The Agent Chief of Staff Network</h2>
   <p>My earlier work on reliable retrieval and knowledge graphs led to a practical question: what does it take for a small team to use AI on a decision that matters? I've been testing that in my own healthcare decisions, in teaching materials for art conservation, and in public-records research.</p>
